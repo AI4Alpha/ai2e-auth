@@ -1,0 +1,33 @@
+{
+  "name": "ai2e-auth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI4A account sign-in for DeepSeek Harness (DSH) with the AI2E balance, usage and API keys; keys become model routes automatically.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AI4Alpha/ai2e-auth.git"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "check": "npm --prefix plugins/account run check && npm --prefix plugins/ui-kit run check",
+    "test": "npm --prefix plugins/account test && npm --prefix plugins/ui-kit test",
+    "release": "node scripts/release.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "undici": "^7.30.0",
+    "yaml": "^2.9.1"
+  },
+  "ai2e": {
+    "repo": "AI4Alpha/ai2e-auth",
+    "bundle": "account",
+    "mode": "standalone",
+    "asset": "ai2e-auth"
+  }
+}
