@@ -1,8 +1,8 @@
 # ai2e-auth
 
-DeepSeek Harness（DSH）的 AI4A 账号插件：用 AI4A 账号登录并授权 ai2e，侧栏账号菜单显示昵称、邮箱、余额，输入框下显示 AI2E 余额，「AI2E 账户」页管理套餐、用量与密钥，创建密钥时自动写入模型线路。
+DeepSeek Harness（DSH）插件 ai2e-auth：用 AI4A 账号登录并授权 ai2e，侧栏账号菜单显示昵称、邮箱、余额，输入框下显示 AI2E 余额，「AI2E 账户」页管理套餐、用量与密钥，创建密钥时自动写入模型线路。
 
-AI4A account sign-in for DeepSeek Harness (DSH): the sidebar account menu shows your nickname, email and AI2E balance, the composer shows the balance, and the AI2E account page manages plans, usage and API keys; a new key becomes a model route automatically.
+ai2e-auth for DeepSeek Harness (DSH): AI4A account sign-in; the sidebar account menu shows your nickname, email and AI2E balance, the composer shows the balance, and the AI2E account page manages plans, usage and API keys; a new key becomes a model route automatically.
 
 需要其余 AI2E 插件（审核、Linear 委托、架构图、技能、记忆等）时安装 [ai2e](https://github.com/AI4Alpha/ai2e)，它已包含本插件，两者不要同时安装。
 
@@ -10,14 +10,15 @@ AI4A account sign-in for DeepSeek Harness (DSH): the sidebar account menu shows 
 
 需要 DSH 0.2.1-rc.4 或更高、低于 0.4。
 
+- **在 DSH 里安装（桌面版用这个）**：打开「插件 → 添加插件」，填入 npm 包名 `@ai4a/ai2e-auth`。
 - **插件市场**：在 DSH 插件市场搜索 `ai2e-auth` 安装。
-- **npm**：运行 `dsh plugin add @ai4a/ai2e-auth`，或在 DSH「插件 → 添加插件」填入 `@ai4a/ai2e-auth`。
-- **Release 安装包**：在 DSH「插件 → 添加插件」填入下面的地址，或运行：
+- **命令行**：`--profile` 写在 `add` 前面（`add` 之后的参数会原样交给 pnpm）。桌面版的 desktop profile 由应用管理，命令行装不进去，请用上面的「添加插件」。
 
   ```bash
-  dsh plugin add https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.3/ai2e-auth-0.1.3.tgz
+  dsh plugin --profile <profile 名称> add @ai4a/ai2e-auth
   ```
 
+- **Release 安装包**：在「插件 → 添加插件」填入 `https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.4/ai2e-auth-0.1.4.tgz`（或把它放在上面命令里的 `@ai4a/ai2e-auth` 位置）。
 - **从源码链接**（开发用）：在「插件 → 添加插件」选择本仓库的 `plugins/account` 目录。
 
 ## 使用
