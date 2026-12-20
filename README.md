@@ -11,6 +11,7 @@ AI4A account sign-in for DeepSeek Harness (DSH): the sidebar account menu shows 
 需要 DSH 0.2.1-rc.4 或更高、低于 0.4。
 
 - **插件市场**：在 DSH 插件市场搜索 `ai2e-auth` 安装。
+- **npm**：运行 `dsh plugin add @ai4a/account`，或在 DSH「插件 → 添加插件」填入 `@ai4a/account`。
 - **Release 安装包**：在 DSH「插件 → 添加插件」填入下面的地址，或运行：
 
   ```bash
