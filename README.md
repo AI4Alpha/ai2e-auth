@@ -14,7 +14,7 @@ AI4A account sign-in for DeepSeek Harness (DSH): the sidebar account menu shows 
 - **Release 安装包**：在 DSH「插件 → 添加插件」填入下面的地址，或运行：
 
   ```bash
-  dsh plugin add https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.0/ai2e-auth-0.1.0.tgz
+  dsh plugin add https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.1/ai2e-auth-0.1.1.tgz
   ```
 
 - **从源码链接**（开发用）：在「插件 → 添加插件」选择本仓库的 `plugins/account` 目录。
