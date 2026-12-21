@@ -1,6 +1,6 @@
 {
   "name": "ai2e-auth",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "description": "AI4A account sign-in for DeepSeek Harness (DSH) with the AI2E balance, usage and API keys; keys become model routes automatically.",
   "license": "MIT",
