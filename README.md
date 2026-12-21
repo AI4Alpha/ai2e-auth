@@ -18,8 +18,8 @@ ai2e-auth for DeepSeek Harness (DSH): AI4A account sign-in; the sidebar account 
   dsh plugin --profile <profile 名称> add @ai4a/ai2e-auth
   ```
 
-- **Release 安装包**：在「插件 → 添加插件」填入 `https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.5/ai2e-auth-0.1.5.tgz`（或把它放在上面命令里的 `@ai4a/ai2e-auth` 位置）。
-- **从源码链接**（开发用）：在「插件 → 添加插件」选择本仓库的 `plugins/account` 目录。
+- **Release 安装包**：在「插件 → 添加插件」填入 `https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.6/ai2e-auth-0.1.6.tgz`（或把它放在上面命令里的 `@ai4a/ai2e-auth` 位置）。
+- **从源码链接**（开发用）：在「插件 → 添加插件」选择本仓库的 `plugins/ai2e-auth` 目录。
 
 ## 使用
 
@@ -27,7 +27,7 @@ ai2e-auth for DeepSeek Harness (DSH): AI4A account sign-in; the sidebar account 
 2. ai2e 授权时操作权限选「读写」，之后菜单显示昵称、邮箱和余额。
 3. 账号菜单「API 管理」打开「AI2E 账户」页：「套餐」看余额与订阅用量、充值；「用量」看明细；「密钥」选 Agent 协议创建 API Key，插件把 Key 存进 DSH 凭据并写入模型线路。
 
-默认连接 `account.ai4a.dev` 与 `ai2e.ai4a.dev`，可在插件配置里修改。启用后接管侧栏账号菜单并停用官方账号模型路由；停用或移除插件即恢复。详细行为见 [plugins/account/README.md](plugins/account/README.md)。
+默认连接 `account.ai4a.dev` 与 `ai2e.ai4a.dev`，可在插件配置里修改。启用后接管侧栏账号菜单并停用官方账号模型路由；停用或移除插件即恢复。详细行为见 [plugins/ai2e-auth/README.md](plugins/ai2e-auth/README.md)。
 
 ## 开发
 
@@ -38,7 +38,7 @@ npm test
 npm run release    # 在 dist/ 生成 Release 用的安装包与 SHA256SUMS
 ```
 
-推送 `v<版本>` 标签后，GitHub Actions 检查、打包，创建 Release 并发布到 npm（可信发布，不存令牌；同一版本重跑不会重复发布）。`plugins/account/client.js` 是提交在库里的构建产物，改了 `src/` 后运行 `npm --prefix plugins/account run build`。
+推送 `v<版本>` 标签后，GitHub Actions 检查、打包，创建 Release 并发布到 npm（可信发布，不存令牌；同一版本重跑不会重复发布）。`plugins/ai2e-auth/client.js` 是提交在库里的构建产物，改了 `src/` 后运行 `npm --prefix plugins/ai2e-auth run build`。
 
 ## 许可
 

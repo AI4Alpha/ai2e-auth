@@ -1,4 +1,4 @@
-// Static checks: build-time library only (no DSH declaration, not in the Workbench catalog), inlineable sources, syntax.
+// Static checks: build-time library only (no DSH declaration, not in the ai2e catalog), inlineable sources, syntax.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -12,11 +12,11 @@ const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 check(pkg.name === '@ai4a/ui-kit' && pkg.private === true && pkg.type === 'module', 'package identity');
 check(!pkg.dsh, 'ui-kit is not a DSH component: package.json must not declare dsh');
 check(!pkg.dependencies && !pkg.devDependencies && !pkg.exports, 'no dependencies, no runtime exports');
-// 没有 Workbench 组合包时没有 catalog 可查。
-const catalogFile = join(root, '..', 'workbench', 'catalog.json');
+// 没有 ai2e 组合包时没有 catalog 可查。
+const catalogFile = join(root, '..', 'ai2e', 'catalog.json');
 if (existsSync(catalogFile)) {
   const catalog = JSON.parse(readFileSync(catalogFile, 'utf8'));
-  check(!Object.keys(catalog.plugins).includes('ui-kit'), 'ui-kit must not be listed in plugins/workbench/catalog.json');
+  check(!Object.keys(catalog.plugins).includes('ui-kit'), 'ui-kit must not be listed in plugins/ai2e/catalog.json');
 }
 
 const sources = readdirSync(join(root, 'src')).map((f) => 'src/' + f);

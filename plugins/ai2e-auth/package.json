@@ -54,6 +54,6 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AI4Alpha/ai2e-auth.git",
-    "directory": "plugins/account"
+    "directory": "plugins/ai2e-auth"
   }
 }
