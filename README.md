@@ -18,7 +18,7 @@ ai2e-auth for DeepSeek Harness (DSH): AI4A account sign-in; the sidebar account 
   dsh plugin --profile <profile 名称> add @ai4a/ai2e-auth
   ```
 
-- **Release 安装包**：在「插件 → 添加插件」填入 `https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.6/ai2e-auth-0.1.6.tgz`（或把它放在上面命令里的 `@ai4a/ai2e-auth` 位置）。
+- **Release 安装包**：在「插件 → 添加插件」填入 `https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.7/ai2e-auth-0.1.7.tgz`（或把它放在上面命令里的 `@ai4a/ai2e-auth` 位置）。
 - **从源码链接**（开发用）：在「插件 → 添加插件」选择本仓库的 `plugins/ai2e-auth` 目录。
 
 ## 使用
